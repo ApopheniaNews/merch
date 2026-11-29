@@ -1,6 +1,6 @@
 version: 2
 updates:
-  - package-ecosystem: npm
+  - package-ecosystem: bun
     directories:
       - "/"
     schedule:
@@ -9,6 +9,6 @@ updates:
     cooldown:
       default-days: 14
     groups:
-      npm-patch:
+      bun-patch:
         update-types:
           - patch
